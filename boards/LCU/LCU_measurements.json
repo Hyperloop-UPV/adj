@@ -1,0 +1,76 @@
+[
+  {
+    "id": 3008,
+    "name": "Levitation Height",
+    "type": "float32",
+    "podUnits": "mm",
+    "displayUnits": "mm",
+    "alias": "levitation_height"
+  },
+  {
+    "id": 3009,
+    "name": "Target Height",
+    "type": "float32",
+    "podUnits": "mm",
+    "displayUnits": "mm",
+    "alias": "target_height"
+  },
+  {
+    "id": 3010,
+    "name": "Coil Current",
+    "type": "float32",
+    "podUnits": "A",
+    "displayUnits": "A",
+    "alias": "coil_current"
+  },
+  {
+    "id": 3011,
+    "name": "Coil Temperature",
+    "type": "float32",
+    "podUnits": "ºC",
+    "displayUnits": "ºC",
+    "alias": "coil_temperature"
+  },
+  {
+    "id": 3012,
+    "name": "Controller Enabled",
+    "type": "bool",
+    "alias": "controller_enabled"
+  },
+  {
+    "id": 3013,
+    "name": "Controller State",
+    "type": "enum",
+    "enumValues": [
+      "Disabled",
+      "Starting",
+      "Levitating",
+      "Fault"
+    ],
+    "alias": "controller_state"
+  },
+  {
+    "id": 3014,
+    "name": "Control Cycle Count",
+    "type": "uint32",
+    "podUnits": "count",
+    "displayUnits": "count",
+    "alias": "cycle_count"
+  },
+  {
+    "id": 3015,
+    "name": "Control Error",
+    "type": "float64",
+    "podUnits": "mm",
+    "displayUnits": "mm",
+    "alias": "control_error"
+  },
+  {
+    "id": 3033,
+    "name": "Target Height Command",
+    "type": "float32",
+    "podUnits": "mm",
+    "displayUnits": "mm",
+    "alias": "target_height_command"
+  }
+]

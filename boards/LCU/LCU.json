@@ -1,0 +1,15 @@
+{
+  "board_id": 12,
+  "board_ip": "127.0.0.4",
+  "measurements": [
+    "LCU_measurements.json"
+  ],
+  "packets": [
+    "packets.json",
+    "orders.json"
+  ],
+  "sockets": [
+    "sockets.json"
+  ],
+  "mac": "02:00:00:00:00:0C"
+}

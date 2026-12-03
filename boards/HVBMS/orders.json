@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1303,
+    "type": "order",
+    "name": "Set Balancing",
+    "variables": [
+      "balancing_enabled_command"
+    ]
+  }
+]

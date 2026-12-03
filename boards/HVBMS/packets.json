@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1300,
+    "type": "data",
+    "name": "Battery Electrical",
+    "variables": [
+      "pack_voltage",
+      "pack_current",
+      "cell_voltage_min",
+      "cell_voltage_max"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1301,
+    "type": "data",
+    "name": "Battery Temperatures",
+    "variables": [
+      "temperature_min",
+      "temperature_max"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1302,
+    "type": "data",
+    "name": "Battery Status",
+    "variables": [
+      "balancing_enabled",
+      "bms_state"
+    ],
+    "period_type": "ms",
+    "period": 100,
+    "socket": "control_station_udp"
+  }
+]

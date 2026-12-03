@@ -2,14 +2,15 @@
   {
     "type": "order",
     "name": "Brake",
-    "id": 1001
+    "id": 1001,
+    "variables": []
   },
   {
     "id": 1002,
     "type": "order",
     "name": "Duty",
     "variables": [
-      "duty"
+      "duty_command"
     ]
   }
 ]

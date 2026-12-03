@@ -177,8 +177,7 @@ Array of packet definitions for network communication. Packets are separated by 
         "type": "string",
         "name": "string",
         "variables": ["string"],
-        "period_type": "us/ms?",
-        "period": "number?",
+        "period_ms": "number?",
         "socket": "string?"
     }
 ]
@@ -189,9 +188,7 @@ Array of packet definitions for network communication. Packets are separated by 
 - `type`: Packet type string (e.g., "data", "order", "status")
 - `name`: Human-readable packet name
 - `variables`: Array of variable names/measurement IDs included in this packet
-- `period_type`: Optional string specifying the type of measurement for period, either microseconds
-or milliseconds
-- `period`: Optional number specifying the transmission period in milliseconds or microseconds for periodic packets. Can be an integer or floating-point value
+- `period_ms`: Optional number specifying the transmission period in milliseconds for periodic packets. Can be an integer or floating-point value
 - `socket`: Optinal string that should match the name of the socket you want to transmit this packet trhough
 
 **Example:**
@@ -202,8 +199,7 @@ or milliseconds
         "type": "data",
         "name": "Brake Telemetry",
         "variables": ["brake_pressure", "brake_status", "brake_temperature"],
-        "period_type":"ms",
-        "period": 16.67,
+        "period_ms": 16.67,
         "socket": "control_station_udp"
     },
     {

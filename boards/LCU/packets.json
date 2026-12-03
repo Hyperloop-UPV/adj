@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1100,
+    "type": "data",
+    "name": "Levitation Control",
+    "variables": [
+      "levitation_height",
+      "target_height",
+      "control_error"
+    ],
+    "period_type": "ms",
+    "period": 1,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1101,
+    "type": "data",
+    "name": "Coil Electrical",
+    "variables": [
+      "coil_current",
+      "coil_temperature"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1102,
+    "type": "data",
+    "name": "Levitation Status",
+    "variables": [
+      "controller_enabled",
+      "controller_state",
+      "cycle_count"
+    ],
+    "period_type": "ms",
+    "period": 100,
+    "socket": "control_station_udp"
+  }
+]

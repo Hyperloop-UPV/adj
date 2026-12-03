@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1203,
+    "type": "order",
+    "name": "Set Contactor",
+    "variables": [
+      "contactor_closed_command"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1200,
+    "type": "data",
+    "name": "Power Electrical",
+    "variables": [
+      "bus_voltage",
+      "bus_current",
+      "power"
+    ],
+    "period_type": "ms",
+    "period": 1,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1201,
+    "type": "data",
+    "name": "Power Energy",
+    "variables": [
+      "state_of_charge",
+      "energy_wh"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1202,
+    "type": "data",
+    "name": "Power Status",
+    "variables": [
+      "contactor_closed",
+      "precharge_complete",
+      "fault_code"
+    ],
+    "period_type": "ms",
+    "period": 100,
+    "socket": "control_station_udp"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 3016,
+    "name": "Bus Voltage",
+    "type": "float32",
+    "podUnits": "V",
+    "displayUnits": "V",
+    "alias": "bus_voltage"
+  },
+  {
+    "id": 3017,
+    "name": "Bus Current",
+    "type": "float32",
+    "podUnits": "A",
+    "displayUnits": "A",
+    "alias": "bus_current"
+  },
+  {
+    "id": 3018,
+    "name": "Power",
+    "type": "float64",
+    "podUnits": "W",
+    "displayUnits": "W",
+    "alias": "power"
+  },
+  {
+    "id": 3019,
+    "name": "State of Charge",
+    "type": "uint8",
+    "podUnits": "Percentage",
+    "displayUnits": "Percentage",
+    "alias": "state_of_charge"
+  },
+  {
+    "id": 3020,
+    "name": "Contactor Closed",
+    "type": "bool",
+    "alias": "contactor_closed"
+  },
+  {
+    "id": 3021,
+    "name": "Precharge Complete",
+    "type": "bool",
+    "alias": "precharge_complete"
+  },
+  {
+    "id": 3022,
+    "name": "Energy",
+    "type": "uint64",
+    "podUnits": "Wh",
+    "displayUnits": "Wh",
+    "alias": "energy_wh"
+  },
+  {
+    "id": 3023,
+    "name": "Fault Code",
+    "type": "uint16",
+    "podUnits": "count",
+    "displayUnits": "count",
+    "alias": "fault_code"
+  },
+  {
+    "id": 3034,
+    "name": "Contactor Closed Command",
+    "type": "bool",
+    "alias": "contactor_closed_command"
+  }
+]

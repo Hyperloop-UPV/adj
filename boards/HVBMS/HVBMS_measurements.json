@@ -1,0 +1,74 @@
+[
+  {
+    "id": 3024,
+    "name": "Pack Voltage",
+    "type": "float32",
+    "podUnits": "V",
+    "displayUnits": "V",
+    "alias": "pack_voltage"
+  },
+  {
+    "id": 3025,
+    "name": "Pack Current",
+    "type": "float32",
+    "podUnits": "A",
+    "displayUnits": "A",
+    "alias": "pack_current"
+  },
+  {
+    "id": 3026,
+    "name": "Minimum Cell Voltage",
+    "type": "float32",
+    "podUnits": "V",
+    "displayUnits": "V",
+    "alias": "cell_voltage_min"
+  },
+  {
+    "id": 3027,
+    "name": "Maximum Cell Voltage",
+    "type": "float32",
+    "podUnits": "V",
+    "displayUnits": "V",
+    "alias": "cell_voltage_max"
+  },
+  {
+    "id": 3028,
+    "name": "Minimum Temperature",
+    "type": "int16",
+    "podUnits": "ºC",
+    "displayUnits": "ºC",
+    "alias": "temperature_min"
+  },
+  {
+    "id": 3029,
+    "name": "Maximum Temperature",
+    "type": "int16",
+    "podUnits": "ºC",
+    "displayUnits": "ºC",
+    "alias": "temperature_max"
+  },
+  {
+    "id": 3030,
+    "name": "Balancing Enabled",
+    "type": "bool",
+    "alias": "balancing_enabled"
+  },
+  {
+    "id": 3031,
+    "name": "Battery State",
+    "type": "enum",
+    "enumValues": [
+      "Idle",
+      "Charging",
+      "Discharging",
+      "Fault"
+    ],
+    "alias": "bms_state"
+  },
+  {
+    "id": 3035,
+    "name": "Balancing Enabled Command",
+    "type": "bool",
+    "alias": "balancing_enabled_command"
+  }
+]

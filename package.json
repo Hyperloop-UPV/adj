@@ -1,7 +1,7 @@
 {
   "name": "adj",
   "version": "1.0.0",
-  "description": "This document defines the ADJ (Automatic Data Junction) v2 configuration format used by the Hyperloop Control Station. The configuration is organized as a distributed collection of JSON files that define boards, measurements, packets, and general system information.",
+  "description": "ADJv3 configuration and validation for the logging load-test fixture equivalent to test-logging-chimera.",
   "main": "index.js",
   "scripts": {
     "format": "prettier --write '**/*.{json,jsonc}'",

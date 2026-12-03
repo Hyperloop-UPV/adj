@@ -1,9 +1,76 @@
 [
   {
-    "id": "duty",
+    "id": 3000,
     "name": "Duty",
     "type": "uint32",
     "podUnits": "Percentage",
-    "displayUnits": "Percentage"
+    "displayUnits": "Percentage",
+    "alias": "duty"
+  },
+  {
+    "id": 3001,
+    "name": "Vehicle State",
+    "type": "enum",
+    "enumValues": [
+      "Idle",
+      "Ready",
+      "Running",
+      "Fault"
+    ],
+    "alias": "state"
+  },
+  {
+    "id": 3002,
+    "name": "Vehicle Speed",
+    "type": "float32",
+    "podUnits": "m/s",
+    "displayUnits": "m/s",
+    "alias": "speed"
+  },
+  {
+    "id": 3003,
+    "name": "High Pressure",
+    "type": "float32",
+    "podUnits": "bar",
+    "displayUnits": "bar",
+    "alias": "high_pressure"
+  },
+  {
+    "id": 3004,
+    "name": "Low Pressure",
+    "type": "float32",
+    "podUnits": "bar",
+    "displayUnits": "bar",
+    "alias": "low_pressure"
+  },
+  {
+    "id": 3005,
+    "name": "Brakes Enabled",
+    "type": "bool",
+    "alias": "brakes_enabled"
+  },
+  {
+    "id": 3006,
+    "name": "Packet Counter",
+    "type": "uint32",
+    "podUnits": "count",
+    "displayUnits": "count",
+    "alias": "packet_counter"
+  },
+  {
+    "id": 3007,
+    "name": "Uptime",
+    "type": "uint64",
+    "podUnits": "ms",
+    "displayUnits": "ms",
+    "alias": "uptime_ms"
+  },
+  {
+    "id": 3032,
+    "name": "Duty Command",
+    "type": "uint32",
+    "podUnits": "Percentage",
+    "displayUnits": "Percentage",
+    "alias": "duty_command"
   }
 ]
