@@ -21,7 +21,16 @@
     "type": "float32",
     "podUnits": "V",
     "displayUnits": "V",
-    "alias": "cell_voltage_min"
+    "alias": "cell_voltage_min",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          3
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3027,
@@ -45,7 +54,16 @@
     "type": "int16",
     "podUnits": "ºC",
     "displayUnits": "ºC",
-    "alias": "temperature_max"
+    "alias": "temperature_max",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          60
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3030,

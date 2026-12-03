@@ -31,5 +31,29 @@
     "add_state_order": 5,
     "warning": 11,
     "panic": 13
+  },
+  "protectionTypes": {
+    "Above": {
+      "range": false,
+      "text": "Value above {} (measured: %)",
+      "textTime": "Value above {} for %"
+    },
+    "Below": {
+      "range": false,
+      "text": "Value below {} (measured: %)"
+    },
+    "Equal": {
+      "range": false,
+      "text": "Value equal to {} (measured: %)"
+    },
+    "NotEqual": {
+      "range": false,
+      "text": "Value different from {} (measured: %)"
+    },
+    "Range": {
+      "range": true,
+      "text": "Value outside range {} (measured: %)",
+      "textTime": "Value outside range {} for %"
+    }
   }
 }

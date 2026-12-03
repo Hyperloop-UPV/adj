@@ -5,7 +5,16 @@
     "type": "float32",
     "podUnits": "V",
     "displayUnits": "V",
-    "alias": "bus_voltage"
+    "alias": "bus_voltage",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          300
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3017,
@@ -21,7 +30,18 @@
     "type": "float64",
     "podUnits": "W",
     "displayUnits": "W",
-    "alias": "power"
+    "alias": "power",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -5000,
+          100000
+        ],
+        "fault": false,
+        "time": "1s"
+      }
+    ]
   },
   {
     "id": 3019,
@@ -57,7 +77,16 @@
     "type": "uint16",
     "podUnits": "count",
     "displayUnits": "count",
-    "alias": "fault_code"
+    "alias": "fault_code",
+    "protections": [
+      {
+        "type": "NotEqual",
+        "value": [
+          0
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3034,

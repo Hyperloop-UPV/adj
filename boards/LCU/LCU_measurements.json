@@ -5,7 +5,17 @@
     "type": "float32",
     "podUnits": "mm",
     "displayUnits": "mm",
-    "alias": "levitation_height"
+    "alias": "levitation_height",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          5,
+          25
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3009,
@@ -29,13 +39,32 @@
     "type": "float32",
     "podUnits": "ºC",
     "displayUnits": "ºC",
-    "alias": "coil_temperature"
+    "alias": "coil_temperature",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          80
+        ],
+        "fault": true,
+        "time": "500ms"
+      }
+    ]
   },
   {
     "id": 3012,
     "name": "Controller Enabled",
     "type": "bool",
-    "alias": "controller_enabled"
+    "alias": "controller_enabled",
+    "protections": [
+      {
+        "type": "NotEqual",
+        "value": [
+          1
+        ],
+        "fault": false
+      }
+    ]
   },
   {
     "id": 3013,

@@ -5,7 +5,16 @@
     "type": "uint32",
     "podUnits": "Percentage",
     "displayUnits": "Percentage",
-    "alias": "duty"
+    "alias": "duty",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          90
+        ],
+        "fault": false
+      }
+    ]
   },
   {
     "id": 3001,
@@ -17,7 +26,16 @@
       "Running",
       "Fault"
     ],
-    "alias": "state"
+    "alias": "state",
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          3
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": 3002,
@@ -25,7 +43,24 @@
     "type": "float32",
     "podUnits": "m/s",
     "displayUnits": "m/s",
-    "alias": "speed"
+    "alias": "speed",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          30
+        ],
+        "fault": false
+      },
+      {
+        "type": "Above",
+        "value": [
+          40
+        ],
+        "fault": true,
+        "time": "250ms"
+      }
+    ]
   },
   {
     "id": 3003,
