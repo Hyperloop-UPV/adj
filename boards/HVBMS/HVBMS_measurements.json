@@ -18,7 +18,16 @@
     "name": "Minimum Cell Voltage",
     "type": "float32",
     "podUnits": "V",
-    "displayUnits": "V"
+    "displayUnits": "V",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          3
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": "cell_voltage_max",
@@ -39,7 +48,16 @@
     "name": "Maximum Temperature",
     "type": "int16",
     "podUnits": "ºC",
-    "displayUnits": "ºC"
+    "displayUnits": "ºC",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          60
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": "balancing_enabled",

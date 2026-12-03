@@ -4,7 +4,17 @@
     "name": "Levitation Height",
     "type": "float32",
     "podUnits": "mm",
-    "displayUnits": "mm"
+    "displayUnits": "mm",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          5,
+          25
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": "target_height",
@@ -25,12 +35,31 @@
     "name": "Coil Temperature",
     "type": "float32",
     "podUnits": "ºC",
-    "displayUnits": "ºC"
+    "displayUnits": "ºC",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          80
+        ],
+        "fault": true,
+        "time": "500ms"
+      }
+    ]
   },
   {
     "id": "controller_enabled",
     "name": "Controller Enabled",
-    "type": "bool"
+    "type": "bool",
+    "protections": [
+      {
+        "type": "NotEqual",
+        "value": [
+          1
+        ],
+        "fault": false
+      }
+    ]
   },
   {
     "id": "controller_state",

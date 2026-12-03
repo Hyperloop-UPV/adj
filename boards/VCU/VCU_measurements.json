@@ -4,7 +4,16 @@
     "name": "Duty",
     "type": "uint32",
     "podUnits": "Percentage",
-    "displayUnits": "Percentage"
+    "displayUnits": "Percentage",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          90
+        ],
+        "fault": false
+      }
+    ]
   },
   {
     "id": "state",
@@ -15,6 +24,15 @@
       "Ready",
       "Running",
       "Fault"
+    ],
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          3
+        ],
+        "fault": true
+      }
     ]
   },
   {
@@ -22,7 +40,24 @@
     "name": "Vehicle Speed",
     "type": "float32",
     "podUnits": "m/s",
-    "displayUnits": "m/s"
+    "displayUnits": "m/s",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          30
+        ],
+        "fault": false
+      },
+      {
+        "type": "Above",
+        "value": [
+          40
+        ],
+        "fault": true,
+        "time": "250ms"
+      }
+    ]
   },
   {
     "id": "high_pressure",

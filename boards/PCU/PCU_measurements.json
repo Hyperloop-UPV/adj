@@ -4,7 +4,16 @@
     "name": "Bus Voltage",
     "type": "float32",
     "podUnits": "V",
-    "displayUnits": "V"
+    "displayUnits": "V",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          300
+        ],
+        "fault": true
+      }
+    ]
   },
   {
     "id": "bus_current",
@@ -18,7 +27,18 @@
     "name": "Power",
     "type": "float64",
     "podUnits": "W",
-    "displayUnits": "W"
+    "displayUnits": "W",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -5000,
+          100000
+        ],
+        "fault": false,
+        "time": "1s"
+      }
+    ]
   },
   {
     "id": "state_of_charge",
@@ -49,6 +69,15 @@
     "name": "Fault Code",
     "type": "uint16",
     "podUnits": "count",
-    "displayUnits": "count"
+    "displayUnits": "count",
+    "protections": [
+      {
+        "type": "NotEqual",
+        "value": [
+          0
+        ],
+        "fault": true
+      }
+    ]
   }
 ]

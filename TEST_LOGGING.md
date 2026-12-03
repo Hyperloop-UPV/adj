@@ -132,3 +132,44 @@ python3 .github/workflows/scripts/adj-tester/main.py --no-color
 
 Every measurement is used in telemetry, all packet IDs are globally unique,
 and all measurement, packet, socket and unit references are explicit.
+
+## Protection Test Cases
+
+Twelve protection definitions are shared by the `test-logging-adjv3` and
+`test-logging-chimera` fixtures. They cover all five protection kinds, both
+severities, numeric/enum/boolean values, two protections on one measurement,
+and optional accumulation durations. Thresholds use the raw measurement values
+(pod units); these are synthetic test settings, not operating limits.
+
+| Board | Measurement alias / v2 ID | Position | Kind | Threshold(s) | Severity | Duration |
+| --- | --- | --- | --- | --- | --- | --- |
+| VCU | `duty` | 1 | Above | 90 | Warning | 0 |
+| VCU | `state` | 1 | Equal | 3 | Fault | 0 |
+| VCU | `speed` | 1 | Above | 30 | Warning | 0 |
+| VCU | `speed` | 2 | Above | 40 | Fault | 250ms |
+| LCU | `levitation_height` | 1 | Range | 5, 25 | Fault | 0 |
+| LCU | `controller_enabled` | 1 | NotEqual | 1 | Warning | 0 |
+| LCU | `coil_temperature` | 1 | Above | 80 | Fault | 500ms |
+| PCU | `bus_voltage` | 1 | Below | 300 | Fault | 0 |
+| PCU | `fault_code` | 1 | NotEqual | 0 | Fault | 0 |
+| PCU | `power` | 1 | Range | -5000, 100000 | Warning | 1s |
+| HVBMS | `temperature_max` | 1 | Above | 60 | Fault | 0 |
+| HVBMS | `cell_voltage_min` | 1 | Below | 3 | Fault | 0 |
+
+`Equal` on `state` uses enum index 3 (`Fault`); `NotEqual` on
+`controller_enabled` uses 1 (`true`). An omitted duration is zero. The
+configured duration is protection metadata, not the notification timestamp.
+
+ADJv3 resolves each protection packet ID as `(position << 13) | measurement_id`,
+where positions start at 1 and follow the array order. The v3 loader synthesizes
+these packets; they must not be added to the UDP data packet definitions.
+ADJv2 retains its existing string measurement IDs and uses the same protection
+arrays as metadata; it does not gain v3 numeric measurement IDs.
+
+The v3 fixture also declares `protectionTypes` in `general_info.json`. The v2
+general-info schema does not allow that property, so it remains absent there.
+The v2 validator accepts extra measurement fields but does not validate
+protection semantics. Matching metadata does not establish TCP wire
+compatibility or make Chimera emit protection frames automatically: the sender
+must support the receiver's compound IDs and frame format. The existing message
+severity ID differences are unchanged by this protection-only change.
