@@ -1,6 +1,6 @@
 {
-  "board_id": 7,
-  "board_ip": "192.168.1.7",
+  "board_id": 14,
+  "board_ip": "127.0.0.6",
   "measurements": [
     "HVBMS_measurements.json"
   ],

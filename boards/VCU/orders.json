@@ -1,77 +1,16 @@
 [
-    {
-        "id": 0,
-        "name": "FAULT",
-        "type": "order"
-    },
-    {
-        "id": 30,
-        "name": "Stop",
-        "type": "order"
-    },
-    {
-        "id": 40,
-        "name": "Maintenance",
-        "type": "order"
-    },
-    {
-        "id": 41,
-        "name": "Precharge",
-        "type": "order"
-    },
-    {
-        "id": 42,
-        "name": "Open Contactors",
-        "type": "order"
-    },
-    {
-        "id": 50,
-        "name": "Unbrake",
-        "type": "order"
-    },
-    {
-        "id": 51,
-        "name": "Brake",
-        "type": "order"
-    },
-    {
-        "id": 60,
-        "name": "Static Levitation",
-        "type": "order"
-    },
-    {
-        "id": 61,
-        "name": "Propulsion",
-        "type": "order"
-    },
-    {
-        "id": 62,
-        "name": "Dynamic Levitation",
-        "type": "order"
-    },
-    {
-        "id": 100,
-        "name": "Propulsion Parameterized",
-        "type": "order",
-        "variables": [
-            "propulsion_current_reference"
-        ]
-    },
-    {
-        "id": 101,
-        "name": "Static Levitation Parameterized",
-        "type": "order",
-        "variables": [
-            "levitation_target_height"
-        ]
-    },
-    {
-        "id": 102,
-        "name": "Dynamic Levitation Parameterized",
-        "type": "order",
-        "variables": [
-            "propulsion_current_reference",
-            "levitation_target_height"
-        ]
-    }
+  {
+    "type": "order",
+    "name": "Brake",
+    "id": 1001,
+    "variables": []
+  },
+  {
+    "id": 1002,
+    "type": "order",
+    "name": "Duty",
+    "variables": [
+      "duty"
+    ]
+  }
 ]

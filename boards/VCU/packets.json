@@ -1,62 +1,40 @@
 [
-    {
-        "type": "data",
-        "name": "VCU State",
-        "variables": [
-            "state"
-        ],
-        "id": 249,
-        "period_type": "ms",
-        "period": 10,
-        "socket": "control_station_udp"
-    },
-    {
-        "type": "data",
-        "name": "Pressures",
-        "variables": [
-            "high_pressure",
-            "low_pressure",
-            "pressure_regulator_feedback"
-        ],
-        "id": 252,
-        "period_type": "ms",
-        "period": 10,
-        "socket": "control_station_udp"
-    },
-    {
-        "type": "data",
-        "name": "Brake Status",
-        "variables": [
-            "brakes_status"
-        ],
-        "id": 253,
-        "period_type": "ms",
-        "period": 10,
-        "socket": "control_station_udp"
-    },
-    {
-        "type": "data",
-        "name": "Outputs",
-        "variables": [
-            "electrovalve_enabled"
-        ],
-        "id": 254,
-        "period_type": "ms",
-        "period": 10,
-        "socket": "control_station_udp"
-    },
-    {
-        "type": "data",
-        "name": "Safety",
-        "variables": [
-            "sdc_closed",
-            "hvbms_connected",
-            "pcu_connected",
-            "lcu_connected"
-        ],
-        "id": 255,
-        "period_type": "ms",
-        "period": 10,
-        "socket": "control_station_udp"
-    }
+  {
+    "id": 1000,
+    "type": "data",
+    "name": "Duty Telemetry",
+    "variables": [
+      "duty"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1003,
+    "type": "data",
+    "name": "Vehicle Dynamics",
+    "variables": [
+      "speed",
+      "high_pressure",
+      "low_pressure"
+    ],
+    "period_type": "ms",
+    "period": 10,
+    "socket": "control_station_udp"
+  },
+  {
+    "id": 1004,
+    "type": "data",
+    "name": "Vehicle Status",
+    "variables": [
+      "state",
+      "brakes_enabled",
+      "packet_counter",
+      "uptime_ms"
+    ],
+    "period_type": "ms",
+    "period": 100,
+    "socket": "control_station_udp"
+  }
 ]

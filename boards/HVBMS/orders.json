@@ -1,32 +1,10 @@
 [
   {
+    "id": 1303,
     "type": "order",
-    "name": "FAULT",
-    "variables": [],
-    "id": 0
-  },
-  {
-    "type": "order",
-    "name": "Open Contactors",
-    "variables": [],
-    "id": 901
-  },
-  {
-    "type": "order",
-    "name": "Cell Balance",
-    "variables": [],
-    "id": 902
-  },
-    {
-    "type": "order",
-    "name": "Start Precharge",
-    "variables": [],
-    "id": 903
-  },
-  {
-    "type": "order",
-    "name": "Check Faults",
-    "variables": [],
-    "id": 904
+    "name": "Set Balancing",
+    "variables": [
+      "balancing_enabled"
+    ]
   }
 ]
