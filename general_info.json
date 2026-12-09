@@ -34,11 +34,26 @@
   },
   "message_ids": {
     "state_space": 7,
-    "fault": 2,
-    "info": 1,
+    "fault": 10,
+    "info": 12,
     "blcu_ack": 4,
     "remove_state_order": 6,
     "add_state_order": 5,
-    "warning": 3
+    "warning": 11,
+    "panic": 13
+  },
+  "protectionTypes": {
+    "Equal": {
+      "range": false,
+      "text": "Value is equal to {} (measured: %)"
+    },
+    "Range": {
+      "range": true,
+      "text": "Value out of range {} (measured: %)"
+    },
+    "Below": {
+      "range": false,
+      "text": "Value below {} (measured: %)"
+    }
   }
 }
