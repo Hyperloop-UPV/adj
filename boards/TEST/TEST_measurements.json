@@ -1,26 +1,31 @@
 [
   {
-    "id": "period",
+    "id": 2000,
+    "alias": "period",
     "name": "Message Period",
     "type": "float64"
   },
   {
-    "id": "period_values_order",
+    "id": 2001,
+    "alias": "period_values_order",
     "name": "Period for Values order",
     "type": "float64"
   },
   {
-    "id": "period_udp",
+    "id": 2002,
+    "alias": "period_udp",
     "name": "Period Udp",
     "type": "float64"
   },
   {
-    "id": "period_values",
+    "id": 2003,
+    "alias": "period_values",
     "name": "Period for Values",
     "type": "float64"
   },
   {
-    "id": "state",
+    "id": 2004,
+    "alias": "state",
     "name": "State",
     "type": "enum",
     "enumValues": [
@@ -30,27 +35,32 @@
     ]
   },
   {
-    "id": "value_int",
+    "id": 2005,
+    "alias": "value_int",
     "name": "Val int",
     "type": "int32"
   },
   {
-    "id": "value_uint",
+    "id": 2006,
+    "alias": "value_uint",
     "name": "Val uint",
     "type": "uint32"
   },
   {
-    "id": "value_bool",
+    "id": 2007,
+    "alias": "value_bool",
     "name": "Val bool",
     "type": "bool"
   },
   {
-    "id": "value_float",
+    "id": 2008,
+    "alias": "value_float",
     "name": "Val float",
     "type": "float32"
   },
   {
-    "id": "value_enum",
+    "id": 2009,
+    "alias": "value_enum",
     "name": "Val enum",
     "type": "enum",
     "enumValues": [
