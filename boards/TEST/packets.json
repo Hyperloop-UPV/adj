@@ -7,7 +7,7 @@
       "period_values",
       "state"
     ],
-    "id": 21737
+    "id": 4000
   },
   {
     "type": "data",
@@ -15,7 +15,7 @@
     "variables": [
       "value_int"
     ],
-    "id": 21738
+    "id": 4001
   },
   {
     "type": "data",
@@ -23,7 +23,7 @@
     "variables": [
       "value_uint"
     ],
-    "id": 21739
+    "id": 4002
   },
   {
     "type": "data",
@@ -31,7 +31,7 @@
     "variables": [
       "value_bool"
     ],
-    "id": 21740
+    "id": 4003
   },
   {
     "type": "data",
@@ -39,7 +39,7 @@
     "variables": [
       "value_float"
     ],
-    "id": 21741
+    "id": 4004
   },
   {
     "type": "data",
@@ -47,6 +47,6 @@
     "variables": [
       "value_enum"
     ],
-    "id": 21742
+    "id": 4005
   }
 ]
