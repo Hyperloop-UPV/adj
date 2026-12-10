@@ -1,0 +1,15 @@
+{
+  "board_id": 2,
+  "board_ip": "192.168.1.9",
+  "mac": "38:A7:46:6E:82:D2",
+  "measurements": [
+    "TSET_measurements.json"
+  ],
+  "packets": [
+    "orders.json",
+    "packets.json"
+  ],
+  "sockets": [
+    "sockets.json"
+  ]
+}
