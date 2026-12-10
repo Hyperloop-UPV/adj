@@ -28,5 +28,201 @@
       "bus_voltage"
     ],
     "id": 1011
+  },
+  {
+    "type": "order",
+    "name": "SetBoardTemperature",
+    "variables": [
+      "board_temperature"
+    ],
+    "id": 1100
+  },
+  {
+    "type": "order",
+    "name": "SetMotorTemperature",
+    "variables": [
+      "motor_temperature"
+    ],
+    "id": 1101
+  },
+  {
+    "type": "order",
+    "name": "SetBusCurrent",
+    "variables": [
+      "bus_current"
+    ],
+    "id": 1102
+  },
+  {
+    "type": "order",
+    "name": "SetBrakePressure",
+    "variables": [
+      "brake_pressure"
+    ],
+    "id": 1103
+  },
+  {
+    "type": "order",
+    "name": "SetIsolationResistance",
+    "variables": [
+      "isolation_resistance"
+    ],
+    "id": 1104
+  },
+  {
+    "type": "order",
+    "name": "SetBatteryCharge",
+    "variables": [
+      "battery_charge"
+    ],
+    "id": 1105
+  },
+  {
+    "type": "order",
+    "name": "SetContactorFeedback",
+    "variables": [
+      "contactor_feedback"
+    ],
+    "id": 1106
+  },
+  {
+    "type": "order",
+    "name": "SetCoolingEnabled",
+    "variables": [
+      "cooling_enabled"
+    ],
+    "id": 1107
+  },
+  {
+    "type": "order",
+    "name": "SetFaultCode",
+    "variables": [
+      "fault_code"
+    ],
+    "id": 1108
+  },
+  {
+    "type": "order",
+    "name": "SetSignalStrength",
+    "variables": [
+      "signal_strength"
+    ],
+    "id": 1109
+  },
+  {
+    "type": "order",
+    "name": "SetSensorRaw",
+    "variables": [
+      "sensor_raw"
+    ],
+    "id": 1110
+  },
+  {
+    "type": "order",
+    "name": "SetPositionOffset",
+    "variables": [
+      "position_offset"
+    ],
+    "id": 1111
+  },
+  {
+    "type": "order",
+    "name": "SetEncoderPosition",
+    "variables": [
+      "encoder_position"
+    ],
+    "id": 1112
+  },
+  {
+    "type": "order",
+    "name": "SetUptimeTicks",
+    "variables": [
+      "uptime_ticks"
+    ],
+    "id": 1113
+  },
+  {
+    "type": "order",
+    "name": "SetDistanceTravelled",
+    "variables": [
+      "distance_travelled"
+    ],
+    "id": 1114
+  },
+  {
+    "type": "order",
+    "name": "SetVibration",
+    "variables": [
+      "vibration"
+    ],
+    "id": 1115
+  },
+  {
+    "type": "order",
+    "name": "SetHeartbeatCounter",
+    "variables": [
+      "heartbeat_counter"
+    ],
+    "id": 1116
+  },
+  {
+    "type": "order",
+    "name": "SetTestMode",
+    "variables": [
+      "test_mode"
+    ],
+    "id": 1117
+  },
+  {
+    "type": "order",
+    "name": "SetPowerValues",
+    "variables": [
+      "bus_voltage",
+      "bus_current",
+      "battery_charge",
+      "isolation_resistance"
+    ],
+    "id": 1118
+  },
+  {
+    "type": "order",
+    "name": "SetThermalValues",
+    "variables": [
+      "board_temperature",
+      "motor_temperature",
+      "cooling_enabled"
+    ],
+    "id": 1119
+  },
+  {
+    "type": "order",
+    "name": "SetSafetyValues",
+    "variables": [
+      "emergency_stop",
+      "brake_pressure",
+      "contactor_feedback",
+      "fault_code"
+    ],
+    "id": 1120
+  },
+  {
+    "type": "order",
+    "name": "SetStateMachineState",
+    "variables": [
+      "state_machine_state"
+    ],
+    "id": 1121
+  },
+  {
+    "type": "order",
+    "name": "OpenContactors",
+    "variables": [],
+    "id": 1122
+  },
+  {
+    "type": "order",
+    "name": "ResetFaults",
+    "variables": [],
+    "id": 1123
   }
 ]

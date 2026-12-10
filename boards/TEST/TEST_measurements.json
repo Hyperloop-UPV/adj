@@ -9,6 +9,15 @@
       "CONNECTED",
       "FAULT",
       "HV_ENGAGED"
+    ],
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          2
+        ],
+        "fault": true
+      }
     ]
   },
   {
@@ -24,6 +33,14 @@
           10.0
         ],
         "fault": true
+      },
+      {
+        "type": "Range",
+        "value": [
+          1.0,
+          9.0
+        ],
+        "fault": false
       }
     ]
   },
@@ -54,6 +71,434 @@
           12.0
         ],
         "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          28.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Below",
+        "value": [
+          14.0
+        ],
+        "fault": false
+      },
+      {
+        "type": "Above",
+        "value": [
+          26.0
+        ],
+        "fault": false
+      }
+    ],
+    "podUnits": "V",
+    "displayUnits": "V"
+  },
+  {
+    "id": 1020,
+    "alias": "board_temperature",
+    "name": "Board Temperature",
+    "type": "int16",
+    "podUnits": "ºC",
+    "displayUnits": "ºC",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -20,
+          85
+        ],
+        "fault": true
+      },
+      {
+        "type": "Range",
+        "value": [
+          -10,
+          70
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "alias": "motor_temperature",
+    "name": "Motor Temperature",
+    "type": "float32",
+    "podUnits": "ºC",
+    "displayUnits": "ºC",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          100.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          80.0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "alias": "bus_current",
+    "name": "Bus Current",
+    "type": "float32",
+    "podUnits": "A",
+    "displayUnits": "A",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -100.0,
+          100.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Range",
+        "value": [
+          -80.0,
+          80.0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1023,
+    "alias": "brake_pressure",
+    "name": "Brake Pressure",
+    "type": "float32",
+    "podUnits": "bar",
+    "displayUnits": "bar",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          4.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          10.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Below",
+        "value": [
+          5.0
+        ],
+        "fault": false
+      },
+      {
+        "type": "Above",
+        "value": [
+          9.0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1024,
+    "alias": "isolation_resistance",
+    "name": "Isolation Resistance",
+    "type": "uint32",
+    "podUnits": "MOhm",
+    "displayUnits": "MOhm",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          1
+        ],
+        "fault": true
+      },
+      {
+        "type": "Below",
+        "value": [
+          2
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "alias": "battery_charge",
+    "name": "Battery Charge",
+    "type": "uint8",
+    "podUnits": "%",
+    "displayUnits": "%",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          10
+        ],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          100
+        ],
+        "fault": true
+      },
+      {
+        "type": "Below",
+        "value": [
+          20
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1026,
+    "alias": "contactor_feedback",
+    "name": "Contactor Feedback",
+    "type": "bool",
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          0
+        ],
+        "fault": true
+      }
+    ]
+  },
+  {
+    "id": 1027,
+    "alias": "cooling_enabled",
+    "name": "Cooling Enabled",
+    "type": "bool",
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1028,
+    "alias": "fault_code",
+    "name": "Fault Code",
+    "type": "enum",
+    "enumValues": [
+      "NONE",
+      "SENSOR",
+      "COMMUNICATION",
+      "POWER"
+    ],
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          1
+        ],
+        "fault": false
+      },
+      {
+        "type": "Equal",
+        "value": [
+          2
+        ],
+        "fault": true
+      },
+      {
+        "type": "Equal",
+        "value": [
+          3
+        ],
+        "fault": true
+      }
+    ]
+  },
+  {
+    "id": 1029,
+    "alias": "signal_strength",
+    "name": "Signal Strength",
+    "type": "int8",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -100,
+          -20
+        ],
+        "fault": true
+      },
+      {
+        "type": "Below",
+        "value": [
+          -80
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1030,
+    "alias": "sensor_raw",
+    "name": "Raw Sensor Value",
+    "type": "uint16",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          100,
+          4000
+        ],
+        "fault": true
+      },
+      {
+        "type": "Range",
+        "value": [
+          200,
+          3900
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "alias": "position_offset",
+    "name": "Position Offset",
+    "type": "int32",
+    "podUnits": "mm",
+    "displayUnits": "mm",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -10000,
+          10000
+        ],
+        "fault": true
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "alias": "encoder_position",
+    "name": "Encoder Position",
+    "type": "int64",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          -1000000,
+          1000000
+        ],
+        "fault": true
+      }
+    ]
+  },
+  {
+    "id": 1033,
+    "alias": "uptime_ticks",
+    "name": "Uptime Ticks",
+    "type": "uint64",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          1000000000
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1034,
+    "alias": "distance_travelled",
+    "name": "Distance Travelled",
+    "type": "float64",
+    "podUnits": "m",
+    "displayUnits": "m",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [
+          0.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          10000.0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1035,
+    "alias": "vibration",
+    "name": "Vibration",
+    "type": "float32",
+    "podUnits": "G",
+    "displayUnits": "G",
+    "protections": [
+      {
+        "type": "Above",
+        "value": [
+          5.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [
+          2.0
+        ],
+        "fault": false
+      }
+    ]
+  },
+  {
+    "id": 1036,
+    "alias": "heartbeat_counter",
+    "name": "Heartbeat Counter",
+    "type": "uint32"
+  },
+  {
+    "id": 1037,
+    "alias": "test_mode",
+    "name": "Test Mode",
+    "type": "enum",
+    "enumValues": [
+      "IDLE",
+      "MANUAL",
+      "AUTOMATIC",
+      "DIAGNOSTIC"
+    ],
+    "protections": [
+      {
+        "type": "Equal",
+        "value": [
+          3
+        ],
+        "fault": false
       }
     ]
   }

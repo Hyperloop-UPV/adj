@@ -9,5 +9,115 @@
     "socket": "telemetry_udp",
     "period_type": "ms",
     "period": 100
+  },
+  {
+    "type": "data",
+    "name": "PowerTelemetry",
+    "variables": [
+      "bus_voltage",
+      "bus_current",
+      "battery_charge",
+      "isolation_resistance"
+    ],
+    "id": 1501,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 100
+  },
+  {
+    "type": "data",
+    "name": "ThermalTelemetry",
+    "variables": [
+      "board_temperature",
+      "motor_temperature",
+      "cooling_enabled"
+    ],
+    "id": 1502,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 250
+  },
+  {
+    "type": "data",
+    "name": "SafetyTelemetry",
+    "variables": [
+      "emergency_stop",
+      "brake_pressure",
+      "contactor_feedback",
+      "fault_code"
+    ],
+    "id": 1503,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 50
+  },
+  {
+    "type": "data",
+    "name": "SensorTelemetry",
+    "variables": [
+      "sensor_test_val",
+      "sensor_raw",
+      "signal_strength",
+      "vibration"
+    ],
+    "id": 1504,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 20
+  },
+  {
+    "type": "data",
+    "name": "PositionTelemetry",
+    "variables": [
+      "position_offset",
+      "encoder_position",
+      "distance_travelled"
+    ],
+    "id": 1505,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 50
+  },
+  {
+    "type": "data",
+    "name": "DiagnosticsTelemetry",
+    "variables": [
+      "uptime_ticks",
+      "heartbeat_counter",
+      "test_mode"
+    ],
+    "id": 1506,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 1000
+  },
+  {
+    "type": "data",
+    "name": "TestSnapshot",
+    "variables": [
+      "state_machine_state",
+      "sensor_test_val",
+      "emergency_stop",
+      "bus_voltage",
+      "board_temperature",
+      "motor_temperature",
+      "bus_current",
+      "brake_pressure",
+      "isolation_resistance",
+      "battery_charge",
+      "contactor_feedback",
+      "cooling_enabled",
+      "fault_code",
+      "signal_strength",
+      "sensor_raw",
+      "position_offset",
+      "encoder_position",
+      "uptime_ticks",
+      "distance_travelled",
+      "vibration",
+      "heartbeat_counter",
+      "test_mode"
+    ],
+    "id": 1507
   }
 ]
