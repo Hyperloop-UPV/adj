@@ -1,6 +1,7 @@
 {
   "board_id": 1,
   "board_ip": "192.168.1.8",
+  "mac": "38:a7:46:6e:82:d1",
   "measurements": [
     "TEST_measurements.json"
   ],
