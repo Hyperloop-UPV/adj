@@ -1,0 +1,131 @@
+[
+  {
+    "id": "state_machine_state",
+    "name": "State Machine State",
+    "type": "enum",
+    "enumValues":["CONNECTING", "CONNECTED","FAULT","HV_ENGAGED"]
+  },
+
+  {
+    "id": "battery_voltage",
+    "name": "Battery_Voltage",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage2",
+    "name": "Battery_Voltage2",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage3",
+    "name": "Battery_Voltage3",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage4",
+    "name": "Battery_Voltage4",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage5",
+    "name": "Battery_Voltage5",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage6",
+    "name": "Battery_Voltage6",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage7",
+    "name": "Battery_Voltage7",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage8",
+    "name": "Battery_Voltage8",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage9",
+    "name": "Battery_Voltage9",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage10",
+    "name": "Battery_Voltage10",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage11",
+    "name": "Battery_Voltage11",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage12",
+    "name": "Battery_Voltage12",
+    "type" : "float32"
+  },
+  
+  {
+    "id": "battery_voltage13",
+    "name": "Battery_Voltage13",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage14",
+    "name": "Battery_Voltage14",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage15",
+    "name": "Battery_Voltage15",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage16",
+    "name": "Battery_Voltage16",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage17",
+    "name": "Battery_Voltage17",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage18",
+    "name": "Battery_Voltage18",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage19",
+    "name": "Battery_Voltage19",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage20",
+    "name": "Battery_Voltage20",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage21",
+    "name": "Battery_Voltage21",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage22",
+    "name": "Battery_Voltage22",
+    "type" : "float32"
+  },
+    {
+    "id": "battery_voltage23",
+    "name": "Battery_Voltage23",
+    "type" : "float32"
+  },
+  {
+    "id": "battery_voltage24",
+    "name": "Battery_Voltage24",
+    "type" : "float32"
+  }
+
+]

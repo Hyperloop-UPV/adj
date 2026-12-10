@@ -1,0 +1,231 @@
+[
+  {
+    "type": "data",
+    "name": "StateMachineState",
+    "variables": [
+      "state_machine_state"
+    ],
+    "id": 1500,
+    "socket": "telemetry_udp",
+    "period_type": "ms",
+    "period": 100
+  },
+
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry",
+    "variables" : ["battery_voltage"],
+    "id" : 1501,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry2",
+    "variables" : ["battery_voltage2"],
+    "id" : 1502,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry3",
+    "variables" : ["battery_voltage3"],
+    "id" : 1503,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry4",
+    "variables" : ["battery_voltage4"],
+    "id" : 1504,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+    {
+    "type" : "data",
+    "name" : "BatteryTelemtry5",
+    "variables" : ["battery_voltage5"],
+    "id" : 1505,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry6",
+    "variables" : ["battery_voltage6"],
+    "id" : 1506,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry7",
+    "variables" : ["battery_voltage7"],
+    "id" : 1507,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry8",
+    "variables" : ["battery_voltage8"],
+    "id" : 1508,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+    {
+    "type" : "data",
+    "name" : "BatteryTelemtry9",
+    "variables" : ["battery_voltage9"],
+    "id" : 1509,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry10",
+    "variables" : ["battery_voltage10"],
+    "id" : 1510,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry11",
+    "variables" : ["battery_voltage11"],
+    "id" : 1511,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry12",
+    "variables" : ["battery_voltage12"],
+    "id" : 1512,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+    {
+    "type" : "data",
+    "name" : "BatteryTelemtry13",
+    "variables" : ["battery_voltage13"],
+    "id" : 1513,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry14",
+    "variables" : ["battery_voltage14"],
+    "id" : 1514,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry15",
+    "variables" : ["battery_voltage15"],
+    "id" : 1515,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry16",
+    "variables" : ["battery_voltage16"],
+    "id" : 1516,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry17",
+    "variables" : ["battery_voltage17"],
+    "id" : 1517,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+    {
+    "type" : "data",
+    "name" : "BatteryTelemtry18",
+    "variables" : ["battery_voltage18"],
+    "id" : 1518,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry19",
+    "variables" : ["battery_voltage19"],
+    "id" : 1519,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry20",
+    "variables" : ["battery_voltage20"],
+    "id" : 1520,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry21",
+    "variables" : ["battery_voltage21"],
+    "id" : 1521,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+    {
+    "type" : "data",
+    "name" : "BatteryTelemtry22",
+    "variables" : ["battery_voltage22"],
+    "id" : 1522,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry23",
+    "variables" : ["battery_voltage23"],
+    "id" : 1523,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  },
+  {
+    "type" : "data",
+    "name" : "BatteryTelemtry24",
+    "variables" : ["battery_voltage24"],
+    "id" : 1524,
+    "socket" : "telemetry_udp",
+    "period_type" : "ms",
+    "period" : 100
+  }
+  
+]
