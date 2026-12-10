@@ -1,122 +1,146 @@
 [
   {
     "alias": "battery_voltage",
+    "id" : 1501,
     "name": "Battery_Voltage",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage2",
+    "id" : 1502,
     "name": "Battery_Voltage2",
     "type" : "float32"
   },
     {
     "alias": "battery_voltage3",
+    "id" : 1503,
     "name": "Battery_Voltage3",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage4",
+    "id" : 1504,
     "name": "Battery_Voltage4",
     "type" : "float32"
   },
     {
     "alias": "battery_voltage5",
+    "id" : 1505,
     "name": "Battery_Voltage5",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage6",
+    "id" : 1506,
     "name": "Battery_Voltage6",
     "type" : "float32"
   },
     {
     "alias": "battery_voltage7",
+    "id" : 1507,
     "name": "Battery_Voltage7",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage8",
+    "id" : 1508,
     "name": "Battery_Voltage8",
     "type" : "float32"
   },
     {
     "alias": "battery_voltage9",
+    "id" : 1509,
     "name": "Battery_Voltage9",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage10",
+    "id" : 1510,
     "name": "Battery_Voltage10",
     "type" : "float32"
   },
     {
-    "id": "battery_voltage11",
+    "alias": "battery_voltage11",
+    "id" : 1511,
     "name": "Battery_Voltage11",
     "type" : "float32"
   },
   {
     "alias" : "battery_voltage12",
+    "id" : 1512,
     "name": "Battery_Voltage12",
     "type" : "float32"
   },
   
   {
     "alias": "battery_voltage13",
+    "id" : 1513,
     "name": "Battery_Voltage13",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage14",
+    "id" : 1514,
     "name": "Battery_Voltage14",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage15",
+    "id" : 1515,
     "name": "Battery_Voltage15",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage16",
+    "id" : 1516,
     "name": "Battery_Voltage16",
     "type" : "float32"
   },
     {
     "alias": "battery_voltage17",
+    "id" : 1517,
     "name": "Battery_Voltage17",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage18",
+    "id" : 1518,
     "name": "Battery_Voltage18",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage19",
+    "id" : 1519,
     "name": "Battery_Voltage19",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage20",
+    "id" : 1520,
     "name": "Battery_Voltage20",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage21",
+    "id" : 1521,
     "name": "Battery_Voltage21",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage22",
+    "id" : 1522,
     "name": "Battery_Voltage22",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage23",
+    "id" : 1523,
     "name": "Battery_Voltage23",
     "type" : "float32"
   },
   {
     "alias": "battery_voltage24",
+    "id" : 1524,
     "name": "Battery_Voltage24",
     "type" : "float32"
   }
