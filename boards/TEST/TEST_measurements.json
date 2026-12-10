@@ -1,12 +1,5 @@
 [
   {
-    "id": "state_machine_state",
-    "name": "State Machine State",
-    "type": "enum",
-    "enumValues":["CONNECTING", "CONNECTED","FAULT","HV_ENGAGED"]
-  },
-
-  {
     "id": "battery_voltage",
     "name": "Battery_Voltage",
     "type" : "float32"
@@ -77,7 +70,7 @@
     "name": "Battery_Voltage14",
     "type" : "float32"
   },
-    {
+  {
     "id": "battery_voltage15",
     "name": "Battery_Voltage15",
     "type" : "float32"
@@ -107,7 +100,7 @@
     "name": "Battery_Voltage20",
     "type" : "float32"
   },
-    {
+  {
     "id": "battery_voltage21",
     "name": "Battery_Voltage21",
     "type" : "float32"
@@ -117,7 +110,7 @@
     "name": "Battery_Voltage22",
     "type" : "float32"
   },
-    {
+  {
     "id": "battery_voltage23",
     "name": "Battery_Voltage23",
     "type" : "float32"
