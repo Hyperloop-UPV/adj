@@ -1,0 +1,14 @@
+[
+  {
+    "alias": "counter",
+    "id": 1401,
+    "name": "Counter",
+    "type": "uint32"
+  },
+  {
+    "alias": "test_val",
+    "id": 1402,
+    "name": "Test_Val",
+    "type": "float32"
+  }
+]
