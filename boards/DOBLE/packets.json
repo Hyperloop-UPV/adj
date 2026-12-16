@@ -2,6 +2,7 @@
   {
     "type" : "data",
     "id" : 1700,
+    "name" : "Temperatura_RANGE",
     "variables" : ["sensor_test_val"],
     "socket": "telemetry_udp",
     "period_type": "ms",
