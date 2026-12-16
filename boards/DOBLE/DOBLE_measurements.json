@@ -1,4 +1,28 @@
 [
+    {
+    "id": 1003,
+    "alias": "sensor_test_val",
+    "name": "Sensor Test Value",
+    "type": "float32",
+    "protections": [
+      {
+        "type": "Range",
+        "value": [
+          0.0,
+          10.0
+        ],
+        "fault": true
+      },
+      {
+        "type": "Range",
+        "value": [
+          1.0,
+          9.0
+        ],
+        "fault": false
+      }
+    ]
+  },
   {
     "alias": "battery_voltage51",
     "id": 1451,
