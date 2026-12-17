@@ -74,5 +74,647 @@
       "H",
       "I"
     ]
-  }
+  },
+
+
+  {
+    "id": 2010,
+    "alias": "u64_0",
+    "type": "uint64"
+  },
+  {
+    "id": 2011,
+    "alias": "u64_1",
+    "type": "uint64"
+  },
+  {
+    "id": 2012,
+    "alias": "u64_2",
+    "type": "uint64"
+  },
+  {
+    "id": 2013,
+    "alias": "u64_3",
+    "type": "uint64"
+  },
+  {
+    "id": 2014,
+    "alias": "u64_4",
+    "type": "uint64"
+  },
+  {
+    "id": 2015,
+    "alias": "u64_5",
+    "type": "uint64"
+  },
+  {
+    "id": 2016,
+    "alias": "u64_6",
+    "type": "uint64"
+  },
+  {
+    "id": 2017,
+    "alias": "u64_7",
+    "type": "uint64"
+  },
+  {
+    "id": 2018,
+    "alias": "u64_8",
+    "type": "uint64"
+  },
+  {
+    "id": 2019,
+    "alias": "u64_9",
+    "type": "uint64"
+  },
+  {
+    "id": 2020,
+    "alias": "u64_10",
+    "type": "uint64"
+  },
+  {
+    "id": 2021,
+    "alias": "u64_11",
+    "type": "uint64"
+  },
+  {
+    "id": 2022,
+    "alias": "u64_12",
+    "type": "uint64"
+  },
+  {
+    "id": 2023,
+    "alias": "u64_13",
+    "type": "uint64"
+  },
+  {
+    "id": 2024,
+    "alias": "u64_14",
+    "type": "uint64"
+  },
+  {
+    "id": 2025,
+    "alias": "u64_15",
+    "type": "uint64"
+  },
+  {
+    "id": 2026,
+    "alias": "u64_16",
+    "type": "uint64"
+  },
+  {
+    "id": 2027,
+    "alias": "u64_17",
+    "type": "uint64"
+  },
+  {
+    "id": 2028,
+    "alias": "u64_18",
+    "type": "uint64"
+  },
+  {
+    "id": 2029,
+    "alias": "u64_19",
+    "type": "uint64"
+  },
+  {
+    "id": 2030,
+    "alias": "u64_20",
+    "type": "uint64"
+  },
+  {
+    "id": 2031,
+    "alias": "u64_21",
+    "type": "uint64"
+  },
+  {
+    "id": 2032,
+    "alias": "u64_22",
+    "type": "uint64"
+  },
+  {
+    "id": 2033,
+    "alias": "u64_23",
+    "type": "uint64"
+  },
+  {
+    "id": 2034,
+    "alias": "u64_24",
+    "type": "uint64"
+  },
+  {
+    "id": 2035,
+    "alias": "u64_25",
+    "type": "uint64"
+  },
+  {
+    "id": 2036,
+    "alias": "u64_26",
+    "type": "uint64"
+  },
+  {
+    "id": 2037,
+    "alias": "u64_27",
+    "type": "uint64"
+  },
+  {
+    "id": 2038,
+    "alias": "u64_28",
+    "type": "uint64"
+  },
+  {
+    "id": 2039,
+    "alias": "u64_29",
+    "type": "uint64"
+  },
+  {
+    "id": 2040,
+    "alias": "u64_30",
+    "type": "uint64"
+  },
+  {
+    "id": 2041,
+    "alias": "u64_31",
+    "type": "uint64"
+  },
+  {
+    "id": 2042,
+    "alias": "u64_32",
+    "type": "uint64"
+  },
+  {
+    "id": 2043,
+    "alias": "u64_33",
+    "type": "uint64"
+  },
+  {
+    "id": 2044,
+    "alias": "u64_34",
+    "type": "uint64"
+  },
+  {
+    "id": 2045,
+    "alias": "u64_35",
+    "type": "uint64"
+  },
+  {
+    "id": 2046,
+    "alias": "u64_36",
+    "type": "uint64"
+  },
+  {
+    "id": 2047,
+    "alias": "u64_37",
+    "type": "uint64"
+  },
+  {
+    "id": 2048,
+    "alias": "u64_38",
+    "type": "uint64"
+  },
+  {
+    "id": 2049,
+    "alias": "u64_39",
+    "type": "uint64"
+  },
+  {
+    "id": 2050,
+    "alias": "u64_40",
+    "type": "uint64"
+  },
+  {
+    "id": 2051,
+    "alias": "u64_41",
+    "type": "uint64"
+  },
+  {
+    "id": 2052,
+    "alias": "u64_42",
+    "type": "uint64"
+  },
+  {
+    "id": 2053,
+    "alias": "u64_43",
+    "type": "uint64"
+  },
+  {
+    "id": 2054,
+    "alias": "u64_44",
+    "type": "uint64"
+  },
+  {
+    "id": 2055,
+    "alias": "u64_45",
+    "type": "uint64"
+  },
+  {
+    "id": 2056,
+    "alias": "u64_46",
+    "type": "uint64"
+  },
+  {
+    "id": 2057,
+    "alias": "u64_47",
+    "type": "uint64"
+  },
+  {
+    "id": 2058,
+    "alias": "u64_48",
+    "type": "uint64"
+  },
+  {
+    "id": 2059,
+    "alias": "u64_49",
+    "type": "uint64"
+  },
+  {
+    "id": 2060,
+    "alias": "u64_50",
+    "type": "uint64"
+  },
+  {
+    "id": 2061,
+    "alias": "u64_51",
+    "type": "uint64"
+  },
+  {
+    "id": 2062,
+    "alias": "u64_52",
+    "type": "uint64"
+  },
+  {
+    "id": 2063,
+    "alias": "u64_53",
+    "type": "uint64"
+  },
+  {
+    "id": 2064,
+    "alias": "u64_54",
+    "type": "uint64"
+  },
+  {
+    "id": 2065,
+    "alias": "u64_55",
+    "type": "uint64"
+  },
+  {
+    "id": 2066,
+    "alias": "u64_56",
+    "type": "uint64"
+  },
+  {
+    "id": 2067,
+    "alias": "u64_57",
+    "type": "uint64"
+  },
+  {
+    "id": 2068,
+    "alias": "u64_58",
+    "type": "uint64"
+  },
+  {
+    "id": 2069,
+    "alias": "u64_59",
+    "type": "uint64"
+  },
+  {
+    "id": 2070,
+    "alias": "u64_60",
+    "type": "uint64"
+  },
+  {
+    "id": 2071,
+    "alias": "u64_61",
+    "type": "uint64"
+  },
+  {
+    "id": 2072,
+    "alias": "u64_62",
+    "type": "uint64"
+  },
+  {
+    "id": 2073,
+    "alias": "u64_63",
+    "type": "uint64"
+  },
+  {
+    "id": 2074,
+    "alias": "u64_64",
+    "type": "uint64"
+  },
+  {
+    "id": 2075,
+    "alias": "u64_65",
+    "type": "uint64"
+  },
+  {
+    "id": 2076,
+    "alias": "u64_66",
+    "type": "uint64"
+  },
+  {
+    "id": 2077,
+    "alias": "u64_67",
+    "type": "uint64"
+  },
+  {
+    "id": 2078,
+    "alias": "u64_68",
+    "type": "uint64"
+  },
+  {
+    "id": 2079,
+    "alias": "u64_69",
+    "type": "uint64"
+  },
+  {
+    "id": 2080,
+    "alias": "u64_70",
+    "type": "uint64"
+  },
+  {
+    "id": 2081,
+    "alias": "u64_71",
+    "type": "uint64"
+  },
+  {
+    "id": 2082,
+    "alias": "u64_72",
+    "type": "uint64"
+  },
+  {
+    "id": 2083,
+    "alias": "u64_73",
+    "type": "uint64"
+  },
+  {
+    "id": 2084,
+    "alias": "u64_74",
+    "type": "uint64"
+  },
+  {
+    "id": 2085,
+    "alias": "u64_75",
+    "type": "uint64"
+  },
+  {
+    "id": 2086,
+    "alias": "u64_76",
+    "type": "uint64"
+  },
+  {
+    "id": 2087,
+    "alias": "u64_77",
+    "type": "uint64"
+  },
+  {
+    "id": 2088,
+    "alias": "u64_78",
+    "type": "uint64"
+  },
+  {
+    "id": 2089,
+    "alias": "u64_79",
+    "type": "uint64"
+  },
+  {
+    "id": 2090,
+    "alias": "u64_80",
+    "type": "uint64"
+  },
+  {
+    "id": 2091,
+    "alias": "u64_81",
+    "type": "uint64"
+  },
+  {
+    "id": 2092,
+    "alias": "u64_82",
+    "type": "uint64"
+  },
+  {
+    "id": 2093,
+    "alias": "u64_83",
+    "type": "uint64"
+  },
+  {
+    "id": 2094,
+    "alias": "u64_84",
+    "type": "uint64"
+  },
+  {
+    "id": 2095,
+    "alias": "u64_85",
+    "type": "uint64"
+  },
+  {
+    "id": 2096,
+    "alias": "u64_86",
+    "type": "uint64"
+  },
+  {
+    "id": 2097,
+    "alias": "u64_87",
+    "type": "uint64"
+  },
+  {
+    "id": 2098,
+    "alias": "u64_88",
+    "type": "uint64"
+  },
+  {
+    "id": 2099,
+    "alias": "u64_89",
+    "type": "uint64"
+  },
+  {
+    "id": 2100,
+    "alias": "u64_90",
+    "type": "uint64"
+  },
+  {
+    "id": 2101,
+    "alias": "u64_91",
+    "type": "uint64"
+  },
+  {
+    "id": 2102,
+    "alias": "u64_92",
+    "type": "uint64"
+  },
+  {
+    "id": 2103,
+    "alias": "u64_93",
+    "type": "uint64"
+  },
+  {
+    "id": 2104,
+    "alias": "u64_94",
+    "type": "uint64"
+  },
+  {
+    "id": 2105,
+    "alias": "u64_95",
+    "type": "uint64"
+  },
+  {
+    "id": 2106,
+    "alias": "u64_96",
+    "type": "uint64"
+  },
+  {
+    "id": 2107,
+    "alias": "u64_97",
+    "type": "uint64"
+  },
+  {
+    "id": 2108,
+    "alias": "u64_98",
+    "type": "uint64"
+  },
+  {
+    "id": 2109,
+    "alias": "u64_99",
+    "type": "uint64"
+  },
+  {
+    "id": 2110,
+    "alias": "u64_100",
+    "type": "uint64"
+  },
+  {
+    "id": 2111,
+    "alias": "u64_101",
+    "type": "uint64"
+  },
+  {
+    "id": 2112,
+    "alias": "u64_102",
+    "type": "uint64"
+  },
+  {
+    "id": 2113,
+    "alias": "u64_103",
+    "type": "uint64"
+  },
+  {
+    "id": 2114,
+    "alias": "u64_104",
+    "type": "uint64"
+  },
+  {
+    "id": 2115,
+    "alias": "u64_105",
+    "type": "uint64"
+  },
+  {
+    "id": 2116,
+    "alias": "u64_106",
+    "type": "uint64"
+  },
+  {
+    "id": 2117,
+    "alias": "u64_107",
+    "type": "uint64"
+  },
+  {
+    "id": 2118,
+    "alias": "u64_108",
+    "type": "uint64"
+  },
+  {
+    "id": 2119,
+    "alias": "u64_109",
+    "type": "uint64"
+  },
+  {
+    "id": 2120,
+    "alias": "u64_110",
+    "type": "uint64"
+  },
+  {
+    "id": 2121,
+    "alias": "u64_111",
+    "type": "uint64"
+  },
+  {
+    "id": 2122,
+    "alias": "u64_112",
+    "type": "uint64"
+  },
+  {
+    "id": 2123,
+    "alias": "u64_113",
+    "type": "uint64"
+  },
+  {
+    "id": 2124,
+    "alias": "u64_114",
+    "type": "uint64"
+  },
+  {
+    "id": 2125,
+    "alias": "u64_115",
+    "type": "uint64"
+  },
+  {
+    "id": 2126,
+    "alias": "u64_116",
+    "type": "uint64"
+  },
+  {
+    "id": 2127,
+    "alias": "u64_117",
+    "type": "uint64"
+  },
+  {
+    "id": 2128,
+    "alias": "u64_118",
+    "type": "uint64"
+  },
+  {
+    "id": 2129,
+    "alias": "u64_119",
+    "type": "uint64"
+  },
+  {
+    "id": 2130,
+    "alias": "u64_120",
+    "type": "uint64"
+  },
+  {
+    "id": 2131,
+    "alias": "u64_121",
+    "type": "uint64"
+  },
+  {
+    "id": 2132,
+    "alias": "u64_122",
+    "type": "uint64"
+  },
+  {
+    "id": 2133,
+    "alias": "u64_123",
+    "type": "uint64"
+  },
+  {
+    "id": 2134,
+    "alias": "u64_124",
+    "type": "uint64"
+  },
+  {
+    "id": 2135,
+    "alias": "u64_125",
+    "type": "uint64"
+  },
+  {
+    "id": 2136,
+    "alias": "u64_126",
+    "type": "uint64"
+  },
+  {
+    "id": 2137,
+    "alias": "u64_127",
+    "type": "uint64"
+  }  
 ]
