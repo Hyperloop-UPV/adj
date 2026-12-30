@@ -3,6 +3,18 @@
     "id": 2000,
     "alias": "period",
     "name": "Message Period",
+    "type": "float64"
+  },
+  {
+    "id": 2001,
+    "alias": "period_values_order",
+    "name": "Period for Values order",
+    "type": "float64"
+  },
+  {
+    "id": 2002,
+    "alias": "period_udp",
+    "name": "Period Udp",
     "type": "float64",
     "protections": [
       {
@@ -21,18 +33,6 @@
         "fault": false
       }
     ]
-  },
-  {
-    "id": 2001,
-    "alias": "period_values_order",
-    "name": "Period for Values order",
-    "type": "float64"
-  },
-  {
-    "id": 2002,
-    "alias": "period_udp",
-    "name": "Period Udp",
-    "type": "float64"
   },
   {
     "id": 2003,
