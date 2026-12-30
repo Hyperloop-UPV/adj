@@ -6,8 +6,8 @@
       "period_udp",
       "period_values",
       "state",
-      "pad_u16_0",
-      "pad_u8_0"
+      "pad_u8_0",
+      "pad_u16_0"
     ],
     "id": 5100
   },
