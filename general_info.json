@@ -47,6 +47,10 @@
       "range": false,
       "text": "Value is equal to {} (measured: %)"
     },
+    "NotEqual": {
+      "range": false,
+      "text": "Value is not equal to {} (measured: %)"
+    },
     "Range": {
       "range": true,
       "text": "Value out of range {} (measured: %)"
@@ -54,6 +58,10 @@
     "Below": {
       "range": false,
       "text": "Value below {} (measured: %)"
+    },
+    "Above": {
+      "range": false,
+      "text": "Value above {} (measured: %)"
     }
   }
 }
