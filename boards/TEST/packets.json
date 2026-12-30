@@ -5,7 +5,9 @@
     "variables": [
       "period_udp",
       "period_values",
-      "state"
+      "state",
+      "pad_u16_0",
+      "pad_u8_0"
     ],
     "id": 5100
   },
