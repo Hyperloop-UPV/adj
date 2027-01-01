@@ -5,11 +5,12 @@
     "variables": [
       "period_udp",
       "period_values",
-      "state",
-      "pad_u8_0",
-      "pad_u16_0"
+      "state"
     ],
-    "id": 5100
+    "id": 5100,
+    "period_type": "us",
+    "period": 1000,
+    "socket": "control_station_udp"
   },
   {
     "type": "data",
@@ -17,7 +18,10 @@
     "variables": [
       "value_int"
     ],
-    "id": 5101
+    "id": 5101,
+    "period_type": "us",
+    "period": 1000,
+    "socket": "control_station_udp"
   },
   {
     "type": "data",
@@ -25,7 +29,10 @@
     "variables": [
       "value_uint"
     ],
-    "id": 5102
+    "id": 5102,
+    "period_type": "ms",
+    "period": 20,
+    "socket": "control_station_udp"
   },
   {
     "type": "data",

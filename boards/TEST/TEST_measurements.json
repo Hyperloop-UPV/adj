@@ -99,19 +99,6 @@
   },
 
   {
-    "id": 1000,
-    "alias": "pad_u8_0",
-    "name": "8 bit padding",
-    "type": "uint8"
-  },
-  {
-    "id": 1002,
-    "alias": "pad_u16_0",
-    "name": "16 bit padding",
-    "type": "uint16"
-  },
-
-  {
     "id": 2010,
     "alias": "u64_0",
     "name": "the u64_0 value",
