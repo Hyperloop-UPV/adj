@@ -3,7 +3,19 @@
     "id": 2000,
     "alias": "period",
     "name": "Message Period",
-    "type": "float64"
+    "type": "float64",
+    "protections": [
+      {
+        "type": "Below",
+        "value": [10.0],
+        "fault": true
+      },
+      {
+        "type": "Above",
+        "value": [0.0],
+        "fault": false
+      }
+    ]
   },
   {
     "id": 2001,

@@ -45,11 +45,11 @@
   "protectionTypes": {
     "Equal": {
       "range": false,
-      "text": "Value is equal to {} (measured: %)"
+      "text": "Value is not equal to {} (measured: %)"
     },
     "NotEqual": {
       "range": false,
-      "text": "Value is not equal to {} (measured: %)"
+      "text": "Value is equal to {} (measured: %)"
     },
     "Range": {
       "range": true,
