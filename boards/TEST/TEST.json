@@ -6,7 +6,6 @@
     "TEST_measurements.json"
   ],
   "packets": [
-    "orders.json",
     "packets.json"
   ],
   "sockets": [
