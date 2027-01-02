@@ -11,6 +11,7 @@
     ],
     "additionalProperties": false,
     "properties": {
+        "adj_version": { "type": "integer", "const": 3 },
         "ports": {
             "type": "object",
             "minProperties": 1,

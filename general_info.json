@@ -1,4 +1,5 @@
 {
+  "adj_version": 3,
   "ports": {
     "TCP_CLIENT": 50401,
     "TCP_SERVER": 50500,
