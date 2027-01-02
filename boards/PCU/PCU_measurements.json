@@ -392,6 +392,9 @@
       0,
       100
     ],
+    "protections": [
+      {"type": "Equal", "value": [1], "fault": true}
+    ],
     "alias": "pcu_gd_fault_a"
   },
   {

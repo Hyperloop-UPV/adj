@@ -9,6 +9,10 @@
       "safe": 400,
       "warning": 446.4
     },
+    "protections": [
+      {"type": "Below", "value": [446.4], "fault": false},
+      {"type": "Below", "value": [400], "fault": true, "time": "250ms"}
+    ],
     "alias": "hvscu-cabinet_HVSCU-Cabinet_total_supercaps_voltage"
   },
   {
@@ -75,6 +79,10 @@
         60
       ]
     },
+    "protections": [
+      {"type": "Range", "value": [10.5, 30.5], "fault": false},
+      {"type": "Range", "value": [5.5, 60], "fault": true}
+    ],
     "alias": "hvscu-cabinet_HVSCU-Cabinet_module_1_max_temp"
   },
   {

@@ -8,6 +8,9 @@
     "above": {
       "warning": 100
     },
+    "protections": [
+      {"type": "Above", "value": [100], "fault": false}
+    ],
     "alias": "bcu_HVSCU-Cabinet_target_charge_voltage"
   },
   {

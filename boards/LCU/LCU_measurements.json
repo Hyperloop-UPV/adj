@@ -35,6 +35,9 @@
       -40,
       40
     ],
+    "protections": [
+      {"type": "Range", "value": [-40, 40], "fault": true}
+    ],
     "alias": "lcu_lcu_desired_current"
   },
   {

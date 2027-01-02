@@ -154,6 +154,9 @@
       "INACTIVE",
       "ACTIVE"
     ],
+    "protections": [
+      {"type": "NotEqual", "value": [1], "fault": false}
+    ],
     "alias": "bmsl_pfm_state"
   },
   {

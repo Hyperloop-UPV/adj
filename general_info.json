@@ -58,7 +58,16 @@
     },
     "Below": {
       "range": false,
-      "text": "Value below {} (measured: %)"
+      "text": "Value below {} (measured: %)",
+      "textTime": "Value below {} for %"
+    },
+    "Above": {
+      "range": false,
+      "text": "Value above {} (measured: %)"
+    },
+    "NotEqual": {
+      "range": false,
+      "text": "Value different from {} (measured: %)"
     }
   }
 }

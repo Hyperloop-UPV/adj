@@ -26,6 +26,9 @@
       "OPERATIONAL",
       "FAULT"
     ],
+    "protections": [
+      {"type": "Equal", "value": [2], "fault": true}
+    ],
     "alias": "vcu_general_state"
   },
   {
